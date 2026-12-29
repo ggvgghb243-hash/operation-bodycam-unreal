@@ -1,0 +1,1 @@
+{"Category":"Games","Description":"OPERATION BODYCAM - Unreal bodycam tactical FPS","EngineAssociation":"5.5","FileVersion":3,"Modules":[{"LoadingPhase":"Default","Name":"OperationBodycam","Type":"Runtime"}],"Plugins":[{"Enabled":true,"Name":"PythonScriptPlugin"},{"Enabled":true,"Name":"EditorScriptingUtilities"}]}
